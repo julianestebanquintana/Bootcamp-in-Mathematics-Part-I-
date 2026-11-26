@@ -12,8 +12,8 @@ Introduction to Algebra, Calculus, and Linear Systems
 * 🐍 **Python Code:** *Colab_Functions*
 
 ### 3. Single-Variable Integral Calculus
-* 📄 **Lecture Slides:** *[Coming Soon]*
-* 🐍 **Python Code:** *[Coming Soon]*
+* 📄 **Lecture Slides:** *Slides_Integral*
+* 🐍 **Python Code:** *Colab_Integral*
 
 ### 4. Vectors, Matrices, and Linear Systems
 * 📄 **Lecture Slides:** *[Coming Soon]*
