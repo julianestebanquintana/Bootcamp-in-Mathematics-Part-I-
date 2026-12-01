@@ -17,4 +17,4 @@ Introduction to Algebra, Calculus, and Linear Systems
 
 ### 4. Vectors, Matrices, and Linear Systems
 * 📄 **Lecture Slides:** *Slides_Linear_Systems*
-* 🐍 **Python Code:** *Colab_notebook_linear*
+* 🐍 **Python Code:** *Colab_notebooks_lineal*
